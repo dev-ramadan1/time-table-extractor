@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Block crawling of dynamic processing and result pages
+Disallow: /process.php
+Disallow: /result.php
+Disallow: /export_pdf.php
+Disallow: /includes/
+Disallow: /uploads/
+
+Sitemap: https://yourdomain.com/sitemap.xml

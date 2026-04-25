@@ -1,0 +1,6 @@
+{
+    "require": {
+        "smalot/pdfparser": "^2.0",
+        "tecnickcom/tcpdf": "^6.7"
+    }
+}
