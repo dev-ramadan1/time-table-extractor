@@ -16,17 +16,17 @@ unset($_SESSION['errors']);
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://yourdomain.com/">
+    <meta property="og:url" content="https://ttextractor.free.nf/">
     <meta property="og:title" content="Smart Timetable Extractor">
     <meta property="og:description" content="Generate a personalized timetable from your course registration instantly.">
-    <meta property="og:image" content="https://yourdomain.com/icon.png">
+    <meta property="og:image" content="https://ttextractor.free.nf/icon.png">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://yourdomain.com/">
     <meta property="twitter:title" content="Smart Timetable Extractor">
     <meta property="twitter:description" content="Generate a personalized timetable from your course registration instantly.">
-    <meta property="twitter:image" content="https://yourdomain.com/icon.png">
+    <meta property="twitter:image" content="https://ttextractor.free.nf/icon.png">
     
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
